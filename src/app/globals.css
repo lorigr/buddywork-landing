@@ -1,0 +1,327 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --foreground-rgb: 0, 0, 0;
+    --background-start-rgb: 214, 219, 220;
+    --background-end-rgb: 255, 255, 255;
+    --calendar-bg: #1c1c1c;
+    --text-color: #f8f7ff;
+    --main-color: #48c58f;
+    --background: 0 0% 2%;
+    --foreground: 248 100% 98%;
+    --card: 0 0% 11%;
+    --card-foreground: 248 100% 98%;
+    --popover: 178 50% 5%;
+    --popover-foreground: 178 5% 90%;
+    --primary: 154 52% 53%;
+    --primary-foreground: 248 100% 98%;
+    --secondary: 170 29% 57%;
+    --secondary-foreground: 248 100% 98%;
+    --base-content: 248 100% 98%;
+    --base-input: 229 10% 21%;
+    --base-200: 229 10% 21%;
+    --base-300: 0 0% 27%;
+    --muted: 0 0% 27%;
+    --muted-foreground: 178 5% 60%;
+    --accent: 0 0% 11%;
+    --accent-foreground: 178 5% 90%;
+    --destructive: 0 100% 30%;
+    --destructive-foreground: 178 5% 90%;
+    --border: 154 52% 53%;
+    --input: 229 10% 21% --ring: 154 52% 53%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --foreground-rgb: 0, 0, 0;
+    --background-start-rgb: 214, 219, 220;
+    --background-end-rgb: 255, 255, 255;
+    --calendar-bg: #1c1c1c;
+    --text-color: #f8f7ff;
+    --main-color: #48c58f;
+    --background: 0 0% 2%;
+    --foreground: 248 100% 98%;
+    --card: 0 0% 11%;
+    --card-foreground: 248 100% 98%;
+    --popover: 0 0% 11%;
+    --popover-foreground: 178 5% 90%;
+    --primary: 154 52% 53%;
+    --primary-foreground: 248 100% 98%;
+    --secondary: 187 97% 87%;
+    --secondary-foreground: 248 100% 98%;
+    --base-content: 248 100% 98%;
+    --base-input: 229 10% 21%;
+    --base-200: 229 10% 21%;
+    --base-300: 0 0% 27%;
+    --muted: 0 0% 27%;
+    --muted-foreground: 178 5% 60%;
+    --accent: 0 0% 11%;
+    --accent-foreground: 178 5% 90%;
+    --destructive: 11 95% 33%;
+    --destructive-foreground: 178 5% 90%;
+    --border: 154 52% 53%;
+    --input: 229 10% 21% --ring: 154 52% 53%;
+    --radius: 1rem;
+  }
+}
+
+.user_link:visited {
+  color: var(--main-color) !important;
+}
+
+/* @media (prefers-color-scheme: dark) { */
+/* canvas { */
+/* filter: invert(0.87) hue-rotate(180deg); */
+/* } */
+/* } */
+
+#app {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden !important;
+}
+
+/* hide the scrollbars */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: -webkit-fill-available;
+  margin: 0;
+  scroll-behavior: smooth;
+  overflow-x: hidden !important;
+  font-family: var(--font-roboto);
+}
+
+body {
+  height: -webkit-fill-available;
+  letter-spacing: -0.025em !important;
+}
+
+input {
+  touch-action: manipulation;
+}
+.radial-progress:after {
+  color: transparent;
+}
+
+@keyframes my-simple-fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 35s linear infinite;
+}
+
+@keyframes logo-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-logo-scroll {
+  animation: logo-scroll 20s linear infinite;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  font-weight: normal;
+  text-align: center;
+  letter-spacing: -0.3px;
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -ms-overflow-style: none;
+  background: var(--background) !important;
+}
+
+@supports (-webkit-touch-callout: none) {
+  /* CSS specific to iOS devices */
+  body {
+    bottom: 10%;
+  }
+}
+
+.landing {
+  color: white !important;
+}
+
+.landing h1 {
+  color: white !important;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+a,
+a:hover,
+a:visited,
+a:active {
+  color: var(--white);
+  text-decoration: none;
+}
+
+h1 {
+  font-weight: 600;
+  font-size: 3em;
+  display: inline-block;
+  padding: 0;
+  margin: 0.2em 0;
+  color: var(--text-color);
+}
+
+h2 {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.4em;
+  padding: 0.1em 0;
+}
+
+h3 {
+  font-style: normal;
+  font-weight: 300;
+  font-size: 1.3em;
+  padding: 0;
+  margin: 0;
+}
+
+h4 {
+  font-style: normal;
+  font-weight: 200;
+  font-size: 0.9em;
+  padding: 0;
+  margin: 0;
+}
+
+p {
+  padding: 0;
+  font-size: 1em;
+  font-weight: 300;
+  color: var(--text-color);
+  font-family: var(--font-poppins);
+  letter-spacing: -0.025em !important;
+}
+
+.navbar-bg {
+  background-color: #1c1c1c71;
+}
+
+.react-calendar__tile {
+  background: var(--calendar-bg) !important;
+}
+
+.react-calendar__navigation button {
+  background: var(--calendar-bg) !important;
+}
+
+.react-calendar__month-view__weekdays {
+  background: var(--calendar-bg) !important;
+}
+
+.react-daterange-picker__calendar .react-calendar {
+  background: var(--calendar-bg) !important;
+}
+
+.react-calendar__tile--active {
+  background: #57cc99 !important;
+}
+
+.react-daterange-picker__wrapper {
+  border-radius: 0.5em;
+}
+
+button.react-daterange-picker__calendar-button.react-daterange-picker__button
+  > svg {
+  fill: #57cc99;
+}
+
+.card-black-color {
+  background-color: #1c1c1c;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 3.5s ease infinite;
+}
+
+.cool-shadow {
+  -webkit-box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 0.5);
+  -moz-box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 0.5);
+  box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 0.5);
+  transition: box-shadow 0.3s ease;
+}
+
+.cool-shadow:hover {
+  -webkit-box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 1);
+  -moz-box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 1);
+  box-shadow: 5px 6px 52px 0px rgba(57, 190, 133, 1);
+}
+
+@keyframes gradientBorderAnimation {
+  0% {
+    border-image-source: linear-gradient(90deg, #28bdab, #c4ffdc);
+  }
+  50% {
+    border-image-source: linear-gradient(90deg, #c4ffdc, #28bdab);
+  }
+  100% {
+    border-image-source: linear-gradient(90deg, #28bdab, #c4ffdc);
+  }
+}
+
+.animate-gradient-border {
+  border-width: 4px;
+  border-style: solid;
+  border-image-slice: 1;
+  animation: gradientBorderAnimation 3s linear infinite;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  welbemo:
+    container_name: welbemo
+    image: welbemo
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_OPTIONS=--max-old-space-size=4096
