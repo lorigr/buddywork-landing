@@ -176,26 +176,6 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="mt-8 flex flex-col space-y-4 border-t border-white/50 pt-8 sm:mt-16 lg:mt-20 lg:flex-row lg:justify-between lg:space-y-0">
-          <p className="text-sm/6 font-medium text-white">
-            &copy; 2025 Welbemo SRL All rights reserved.
-          </p>
-          <div className="flex flex-col space-y-2 lg:flex-row lg:space-x-6 lg:space-y-0">
-            <p className="text-sm/6 font-semibold text-white">
-              Via G. Quarello, 15A, 10135 Torino TO - P.IVA 13206630017
-            </p>
-          </div>
-          <div>
-            Designed with 💚 by{" "}
-            <a
-              target="_blank"
-              href="https://blackpear.studio/"
-              className="font-bold underline"
-            >
-              BlackPearStudio
-            </a>
-          </div>
-        </div>
       </div>
     </footer>
   );
