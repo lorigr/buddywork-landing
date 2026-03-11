@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
 import posthog from "posthog-js";
-import { auth } from "../configurations";
 
 /**
  * Verifies the user ID and returns the verification response.

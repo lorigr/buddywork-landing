@@ -1,5 +1,5 @@
 "use client";
-import { processDateToShow } from "@/app/client/detail/[id]/utils";
+import { formatDate } from "@/utils/time_calc_utils";
 import React, { useContext } from "react";
 import {
   Collapsible,
@@ -62,7 +62,7 @@ export default function PastAnswerDetailCard({
             </div>
             <div className="flex flex-row items-center space-x-3">
               <Badge variant="outline" className="font-normal">
-                {processDateToShow(answer.date)}
+                {formatDate(answer.date)}
               </Badge>
             </div>
           </div>
